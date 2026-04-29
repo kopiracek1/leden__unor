@@ -1,0 +1,28 @@
+p{
+color: rgb(165, 10, 36);
+font-size: xxx-large;
+
+}
+h1{
+    color: rgb(116, 22, 22);
+    font-size: 600%;
+}
+
+body{
+background-color: fuchsia;
+font-family: 'Courier New', Courier, monospace;
+}
+
+div{
+
+background-color: cadetblue;
+border-radius: 90px;
+padding: 90px;
+margin: 1px;
+}
+.info {
+    color: aliceblue;
+
+
+
+}

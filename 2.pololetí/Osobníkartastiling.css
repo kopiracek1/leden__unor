@@ -1,0 +1,109 @@
+body {
+display: grid;
+place-items: center;
+background: black;
+background-image: url("./Lekce_10/646841-top-psychedelic-art-wallpapers-1920x1080-hd-1080p-367786379.jpg")
+
+}
+
+.box {
+    width: 400px;
+    border-style:groove;
+    border-color: blueviolet;
+    background-color: lightblue;
+    border-width: 20px;
+    height: 400px;
+    place-content: center;
+    box-shadow: 100px;
+    box-shadow: black;
+    text-align: center;
+
+    
+    
+}
+
+.nadpis {
+font-size: x-large;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+text-align: center;
+color: aliceblue;
+text-decoration:underline;
+
+}
+
+.nadpis2 {
+color: black;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+
+}
+
+
+.Button {
+background-color: aliceblue;
+color: black;
+height: 100px;
+width: 82px;
+display: inline-block;
+border: 20px;
+border-style: ridge;
+border-radius: 10px;
+font-style: italic;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+transition-duration: 0,3s;
+cursor: pointer;
+text-align: center;
+text-decoration: none;
+margin-top: 20;
+
+
+ }
+
+ .Button:hover{
+    background-color:  red;
+    color: aliceblue;
+
+}
+
+.kontejn {
+height: 250px;
+background-color:aliceblue;
+width: 300px;
+border-radius: 150px;
+margin-left: 55px;
+
+
+
+}
+
+.Button1 {
+background-color: aliceblue;
+color: black;
+height: 100px;
+width: 82px;
+display: inline-block;
+border: 20px;
+border-style: ridge;
+border-radius: 10px;
+font-style: italic;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+transition-duration: 0,3s;
+cursor: pointer;
+text-align: center;
+text-decoration: none;
+margin-top: 20;
+
+
+}
+
+.Button1:hover {
+    background-color:  red;
+    color: aliceblue;
+}
+
+
+.textik {
+padding: 40px;
+
+}
+

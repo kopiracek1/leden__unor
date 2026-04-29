@@ -1,0 +1,41 @@
+body {
+display: grid;
+place-items: center;
+background: black; 
+}
+
+.image {
+border-color: blueviolet;
+border-style: double;
+border-radius: 100px;
+border-width: 50px;
+margin: 17px;
+}
+
+.Nadpis {
+color: chocolate;
+background-color: bisque;
+}
+
+.Button {
+background-color: aliceblue;
+color: black;
+height: 100px;
+width: 100px;
+display: inline-block;
+border: 20px;
+border-style: ridge;
+border-radius: 10px;
+font-style: italic;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+transition-duration: 0,3s;
+cursor: pointer;
+text-align: center;
+text-decoration: none;
+ }
+
+.Button:hover{
+    background-color:  red;
+    color: aliceblue;
+
+}

@@ -1,0 +1,13 @@
+body {
+
+
+
+}
+
+.box {
+    width: 50px;
+    border-style: dashed;
+    border-color: blueviolet;
+    color: chocolate;
+    height: 50px;
+}

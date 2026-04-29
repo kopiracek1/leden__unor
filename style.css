@@ -1,0 +1,30 @@
+.Button {
+background-color:chocolate;
+color: black;
+height: 100px;
+width: 82px;
+display: inline-block;
+border: 20px;
+border-style:double;
+border-radius: 10px;
+font-style: italic;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+transition-duration: 0,3s;
+cursor: pointer;
+text-align: center;
+text-decoration: none;
+margin-top: 20;
+
+ }
+
+ .Button:hover{
+    background-color:brown;
+    color: aliceblue;
+
+}
+
+body {
+background: yellow;
+
+
+}

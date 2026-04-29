@@ -1,0 +1,48 @@
+body {
+background-image: url(./DltLWXrVAAAXC7T-2623845375.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+border-radius: 20px;
+border-right-width: 80px;
+border-bottom-width: 65px;
+border-color: brown;
+border-style: groove;
+}
+
+.Scroll-text {
+width: 80px;
+height: 1000px;
+color: blanchedalmond;
+background-color: rgba(137, 43, 226, 0.5);
+place-items: center;
+}
+
+.nadpis {
+background-color: aliceblue;
+}
+
+.Button {
+background-color: aliceblue;
+color: black;
+height: 100px;
+width: 82px;
+display: inline-block;
+border: 20px;
+border-style: ridge;
+border-radius: 10px;
+font-style: italic;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+transition-duration: 0,3s;
+cursor: pointer;
+text-align: center;
+text-decoration: none;
+margin-top: 20;
+
+ }
+
+ .Button:hover{
+    background-color:  red;
+    color: aliceblue;
+
+}
